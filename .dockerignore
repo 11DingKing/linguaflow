@@ -1,0 +1,16 @@
+.git
+.gitignore
+data/
+*.db
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+bin/
+dist/
+node_modules/
+.env
+.env.local
+.DS_Store
+coverage.out
+*.test
+tmp/
