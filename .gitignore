@@ -1,0 +1,30 @@
+# 依赖与构建产物
+/vendor/
+/bin/
+/dist/
+
+# 运行时数据（SQLite 数据库与 WAL 文件）
+/data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# 本地环境与凭据
+.env
+.env.local
+*.key
+*.pem
+
+# 编辑器与系统文件
+.DS_Store
+.idea/
+.vscode/
+
+# 覆盖率与临时文件
+coverage.out
+*.test
+*.out
+tmp/
